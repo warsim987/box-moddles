@@ -1,0 +1,12 @@
+p {
+    text-decoration: underline;
+    color: brown;
+}
+
+#info1 {
+    font-family: cursive;
+    font-size: medium;
+    font-display: auto;
+    font-weight: 200;
+    font-style: italic;
+}
